@@ -1,0 +1,877 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Group Project Portfolio — Web 1 Team</title>
+    <meta
+      name="description"
+      content="A Web 1 group project portfolio built by Pujan Pujara, Rajesh Bahadur Katuwal, and Md Raian at KCGI."
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=Inter:wght@300;400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- ══ NAV ══ -->
+    <nav>
+      <div class="nav-brand">Group<span>.</span>Portfolio</div>
+      <ul class="nav-links">
+        <li><a href="#project">Project</a></li>
+        <li><a href="#pujan">Pujan</a></li>
+        <li><a href="#rajesh">Rajesh</a></li>
+        <li><a href="#rayain">Raian</a></li>
+      </ul>
+    </nav>
+
+    <!-- ══ HERO ══ -->
+    <div class="hero">
+      <div class="hero-bg"></div>
+      <div class="hero-grid"></div>
+      <div class="hero-content">
+        <div class="hero-eyebrow">KCGI · Group Project · Web 1</div>
+        <h1 class="hero-title">
+          Pujan <span class="gold">·</span> Rajesh
+          <span class="gold">·</span> Raian
+        </h1>
+        <p class="hero-sub">
+          A Web 1 group project built together by three students at KCGI
+          structured in HTML5 and styled in CSS3.
+        </p>
+        <div class="hero-stats">
+          <div>
+            <span class="hero-stat-val">3</span>
+            <div class="hero-stat-lbl">Team Members</div>
+          </div>
+          <div>
+            <span class="hero-stat-val">2</span>
+            <div class="hero-stat-lbl">Files (HTML + CSS)</div>
+          </div>
+          <div>
+            <span class="hero-stat-val">100%</span>
+            <div class="hero-stat-lbl">Responsive</div>
+          </div>
+          <div>
+            <span class="hero-stat-val">1</span>
+            <div class="hero-stat-lbl">Group Submission</div>
+          </div>
+        </div>
+        <div class="scroll-hint">
+          <div class="scroll-arrow"></div>
+          Scroll to explore
+        </div>
+      </div>
+    </div>
+
+    <!-- ══ GROUP MEDIA (VIDEO + AUDIO) ══ -->
+    <div id="project" class="project-section">
+      <p class="section-eyebrow">Group Media</p>
+      <h2 class="section-heading">Our YouTube &amp; Audio</h2>
+      <p class="section-sub">
+        A video and an audio clip from the team, alongside the rest of the
+        project.
+      </p>
+      <div class="project-card">
+        <!-- 🎬 To use a different video, change the ID in both the href and the
+         thumbnail src below (the part after watch?v= in any YouTube URL). -->
+        <a
+          class="yt-card"
+          href="https://youtu.be/Hr5iLG7sUa0?si=opkheV_fbUxMWGm6"
+          target="_blank"
+          rel="noopener"
+        >
+          <img
+            src="https://img.youtube.com/vi/Hr5iLG7sUa0/hqdefault.jpg"
+            alt="Group project video thumbnail"
+            loading="lazy"
+          />
+          <span class="yt-play" aria-hidden="true">▶</span>
+          <span class="yt-label">Watch on YouTube</span>
+        </a>
+
+        <!-- 🎵 This plays a short sample chime so the player works out of the box.
+         Replace the src below with your own audio file or hosted link when ready. -->
+        <div class="audio-player">
+          <audio controls preload="metadata">
+            <source src="sample-audio.wav" type="audio/wav" />
+          </audio>
+        </div>
+      </div>
+    </div>
+
+    <!-- ══ TEAM HEADING ══ -->
+    <div class="team-divider">
+      <div class="team-divider-line">
+        <span class="team-divider-text">Meet the Team</span>
+      </div>
+      <p>Individual portfolios for each group member</p>
+    </div>
+
+    <!-- ══ CV CARDS ══ -->
+    <div class="cv-section">
+      <!-- ── PUJAN PUJARA ── -->
+      <div id="pujan" class="cv-card pujan">
+        <aside class="cv-sidebar">
+          <img
+            class="cv-avatar"
+            src="images/pujan.png"
+            alt="Pujan Pujara"
+            style="object-position: center 20%"
+          />
+
+          <div class="sb-block">
+            <div class="sb-title">Career Objectives</div>
+            <p class="sb-text">
+              A motivated graduate in Bachelor of Information Management with a
+              passion for software development. Proficient in database
+              management, MIS, data analysis, data science, AI, and machine
+              learning, I aim to enhance organizational performance through
+              effective technology solutions. A quick learner with a
+              problem-solving mindset, eager to grow my technical skills and
+              contribute to innovative projects.
+            </p>
+          </div>
+
+          <div class="sb-block">
+            <div class="sb-title">Computer Skills</div>
+            <ul class="sb-skill-list">
+              <li>Python</li>
+              <li>React.js</li>
+              <li>TensorFlow &amp; Keras</li>
+              <li>Flask &amp; FastAPI</li>
+              <li>SQL (MySQL / SQLite)</li>
+              <li>HTML, CSS &amp; Tailwind</li>
+              <li>Git &amp; GitHub</li>
+            </ul>
+          </div>
+
+          <div class="sb-block">
+            <div class="sb-title">Languages</div>
+            <div class="lang-row">
+              <span class="lang-name">Nepali</span>
+              <div class="lang-bar">
+                <div class="lang-fill" style="width: 95%"></div>
+              </div>
+            </div>
+            <div class="lang-row">
+              <span class="lang-name">English</span>
+              <div class="lang-bar">
+                <div class="lang-fill" style="width: 75%"></div>
+              </div>
+            </div>
+            <div class="lang-row">
+              <span class="lang-name">Hindi</span>
+              <div class="lang-bar">
+                <div class="lang-fill" style="width: 60%"></div>
+              </div>
+            </div>
+            <div class="lang-row">
+              <span class="lang-name">Japanese</span>
+              <div class="lang-bar">
+                <div class="lang-fill" style="width: 20%"></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="sb-block">
+            <div class="sb-title">Hobbies</div>
+            <ul class="hobby-list">
+              <li>Reading</li>
+              <li>Travelling</li>
+              <li>Music</li>
+              <li>Sports</li>
+            </ul>
+          </div>
+
+          <div class="sb-block">
+            <div class="sb-title">Current Address</div>
+            <p class="sb-text">604-8432 Kyoto, Japan</p>
+            <div class="map-embed">
+              <iframe
+                src="https://www.google.com/maps?q=604-8432+Kyoto,+Japan&output=embed"
+                loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade"
+                title="Map of 604-8432 Kyoto, Japan"
+              >
+              </iframe>
+            </div>
+            <a
+              class="map-link"
+              href="https://www.google.com/maps?q=604-8432+Kyoto,+Japan"
+              target="_blank"
+              rel="noopener"
+              >Open in Maps ↗</a
+            >
+          </div>
+
+          <div class="sb-id">Student ID: M26WO676 · PUJAN PUJARA</div>
+        </aside>
+
+        <main class="cv-main">
+          <div class="cv-name">PUJAN <span>PUJARA</span></div>
+          <div class="cv-role">
+            AI/ML &amp; Frontend Developer · Web 1 Student
+          </div>
+
+          <ul class="cv-contact">
+            <li>
+              <span class="ci">@</span
+              ><a href="mailto:pujanpujara46@gmail.com"
+                >pujanpujara46@gmail.com</a
+              >
+            </li>
+            <li>
+              <span class="ci">☎</span
+              ><a href="tel:+9779840485212">+977 984-048-5212</a>
+            </li>
+            <li><span class="ci">in</span><a href="#">pujan-pujara</a></li>
+            <li><span class="ci">📍</span>604-8432 Kyoto, Japan</li>
+          </ul>
+
+          <hr class="cv-hr" />
+          <div class="cv-sec-title">Experience</div>
+          <hr class="cv-hr" />
+
+          <div class="cv-entry">
+            <div class="cv-entry-date">Nov 2024 → May 2025</div>
+            <div class="cv-entry-role">
+              AIML Traineeship ·
+              <em>Incessant Rain Academy, Hattisar, Kathmandu</em>
+            </div>
+            <ul>
+              <li>
+                Applied Python to build real-world AI/ML projects, focusing on
+                supervised and unsupervised learning algorithms.
+              </li>
+              <li>
+                Built a Garbage Classification System using transfer learning
+                (ResNet-50) to identify recyclable vs. non-recyclable waste,
+                integrated with a responsive web frontend.
+              </li>
+              <li>
+                Developed a Weather Forecasting Application using Logistic
+                Regression and the OpenWeather API, including EDA, model
+                training, and real-time prediction.
+              </li>
+              <li>
+                Conducted exploratory data analysis with Pandas, Matplotlib, and
+                Seaborn to uncover trends and patterns before applying models.
+              </li>
+              <li>
+                Implemented supervised (logistic regression, decision trees,
+                kNN) and unsupervised (K-means clustering) techniques across
+                weather, health, and pollution datasets.
+              </li>
+              <li>
+                Collaborated in cross-functional teams to integrate ML models
+                into React-based apps via Flask/FastAPI, using Git for version
+                control.
+              </li>
+            </ul>
+          </div>
+
+          <div class="cv-entry">
+            <div class="cv-entry-date">Feb 2024 → Aug 2024</div>
+            <div class="cv-entry-role">
+              Frontend Developer Internship ·
+              <em>Innov8itcode, Thapagaun, Kathmandu</em>
+            </div>
+            <ul>
+              <li>
+                Designed intuitive and user-friendly interfaces for company
+                projects to enhance user experience.
+              </li>
+              <li>
+                Implemented numerous UI features and components in React;
+                learned responsive design, backend integration, state
+                management, and design patterns.
+              </li>
+              <li>
+                Developed and designed the official website for Vira Institute
+                of Science and Technology, ensuring responsive layouts and
+                modern UI practices.
+              </li>
+              <li>
+                Collaborated closely with teams to translate design concepts
+                into functional, visually appealing websites.
+              </li>
+            </ul>
+          </div>
+
+          <div class="contrib-badge">
+            Group Contribution
+            <div class="contrib-bar">
+              <div class="contrib-fill" style="width: 80%"></div>
+            </div>
+            80%
+          </div>
+
+          <hr class="cv-hr" style="margin-top: 1.2rem" />
+          <div class="cv-sec-title">Projects</div>
+          <hr class="cv-hr" />
+          <ul class="cv-research">
+            <li>
+              <strong>Garbage Classification System</strong> — AI-powered waste
+              classifier using a fine-tuned ResNet-50 model, a Flask REST API,
+              and a React + Tailwind frontend.
+            </li>
+            <li>
+              <strong>Weather Forecasting with ML &amp; API</strong> —
+              Logistic-regression rain prediction app combining live OpenWeather
+              data with a FastAPI/React stack and BeautifulSoup scraping.
+            </li>
+            <li>
+              <strong>Donation Website</strong> — Full-stack fundraising
+              platform with admin event verification, built with React,
+              TypeScript, and MySQL.
+            </li>
+            <li>
+              <strong>Group Portfolio Website</strong> (this site) — Designed
+              and built a three-member group portfolio — Web 1, KCGII, 2024.
+            </li>
+          </ul>
+
+          <hr class="cv-hr" style="margin-top: 1.2rem" />
+          <div class="cv-sec-title">Education</div>
+          <hr class="cv-hr" />
+
+          <div class="cv-edu">
+            <div class="cv-edu-date">2026 → Present</div>
+            <div class="cv-edu-deg">
+              <em>M.Sc. in Information Technology</em>, Kyoto College of
+              Graduate Studies for Informatics, Japan
+            </div>
+          </div>
+          <div class="cv-edu">
+            <div class="cv-edu-date">Nov 2019 → Oct 2024</div>
+            <div class="cv-edu-deg">
+              <em>Bachelor of Information Management</em>, Nepal Commerce Campus
+              (NCC), Minbhawan, Kathmandu
+            </div>
+          </div>
+          <div class="cv-edu">
+            <div class="cv-edu-date">2016 → 2018</div>
+            <div class="cv-edu-deg">
+              <em>Higher Secondary Education</em>, National Academy of Science
+              and Technology (NAST), Minbhawan, Kathmandu
+            </div>
+          </div>
+
+          <hr class="cv-hr" style="margin-top: 1.2rem" />
+          <div class="cv-sec-title">Reference</div>
+          <hr class="cv-hr" />
+          <div class="cv-edu">
+            <div class="cv-edu-deg">
+              <em>Mr. Bishal Kharal</em>, Fagoon AI (Pvt.) Ltd.
+            </div>
+            <div style="font-size: 0.8rem; color: #555; margin-top: 3px">
+              +977-9702238160 &nbsp;·&nbsp;
+              <a href="https://fagoon.ai/" target="_blank" rel="noopener"
+                >fagoon.ai</a
+              >
+            </div>
+          </div>
+        </main>
+      </div>
+
+      <!-- ── RAJESH BAHADUR KATUWAL ── -->
+      <div id="rajesh" class="cv-card rajesh">
+        <aside class="cv-sidebar">
+          <img
+            class="cv-avatar"
+            src="images/rajesh.png"
+            alt="Rajesh Bahadur Katuwal"
+            style="object-position: center 22%"
+          />
+
+          <div class="sb-block">
+            <div class="sb-title">Career Objectives</div>
+            <p class="sb-text">
+              To build a successful career as a Site Engineer by applying my
+              civil engineering knowledge, technical skills, and practical
+              experience to contribute to high-quality, safe, and sustainable
+              construction projects in Japan. Committed to continuous learning,
+              professional growth, and supporting innovative engineering
+              solutions while maintaining the highest standards of quality,
+              efficiency, and teamwork.
+            </p>
+          </div>
+
+          <div class="sb-block">
+            <div class="sb-title">Skills</div>
+            <ul class="sb-skill-list">
+              <li>Drawing interpretation &amp; estimation</li>
+              <li>Structural analysis</li>
+              <li>Site supervision</li>
+              <li>Project coordination</li>
+              <li>Problem-solving &amp; decision-making</li>
+            </ul>
+          </div>
+
+          <div class="sb-block">
+            <div class="sb-title">Software</div>
+            <ul class="sb-skill-list">
+              <li>AutoCAD</li>
+              <li>SketchUp</li>
+              <li>SolidWorks</li>
+              <li>Microsoft Excel</li>
+              <li>Microsoft Office</li>
+            </ul>
+          </div>
+
+          <div class="sb-block">
+            <div class="sb-title">Languages</div>
+            <div class="lang-row">
+              <span class="lang-name">Nepali</span>
+              <div class="lang-bar">
+                <div class="lang-fill" style="width: 100%"></div>
+              </div>
+            </div>
+            <div class="lang-row">
+              <span class="lang-name">English</span>
+              <div class="lang-bar">
+                <div class="lang-fill" style="width: 75%"></div>
+              </div>
+            </div>
+            <div class="lang-row">
+              <span class="lang-name">Hindi</span>
+              <div class="lang-bar">
+                <div class="lang-fill" style="width: 75%"></div>
+              </div>
+            </div>
+            <div class="lang-row">
+              <span class="lang-name">Japanese</span>
+              <div class="lang-bar">
+                <div class="lang-fill" style="width: 15%"></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="sb-block">
+            <div class="sb-title">Hobbies</div>
+            <ul class="hobby-list">
+              <li>Exploring infrastructure projects</li>
+              <li>Sketching &amp; technical drawing</li>
+              <li>Photography (buildings, bridges)</li>
+              <li>Self-study</li>
+            </ul>
+          </div>
+
+          <div class="sb-block">
+            <div class="sb-title">Current Address</div>
+            <p class="sb-text">Kyoto, Japan</p>
+            <div class="map-embed">
+              <iframe
+                src="https://www.google.com/maps?q=Kyoto,+Japan&output=embed"
+                loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade"
+                title="Map of Kyoto, Japan"
+              >
+              </iframe>
+            </div>
+            <a
+              class="map-link"
+              href="https://www.google.com/maps?q=Kyoto,+Japan"
+              target="_blank"
+              rel="noopener"
+              >Open in Maps ↗</a
+            >
+          </div>
+
+          <div class="sb-id">Student ID: M26W0704 · RAJESH BAHADUR KATUWAL</div>
+        </aside>
+
+        <main class="cv-main">
+          <div class="cv-name">
+            RAJESH <span>BAHADUR&nbsp</span><span>KATUWAL</span>
+          </div>
+          <div class="cv-role">Site Civil Engineer · Web 1 Student</div>
+
+          <ul class="cv-contact">
+            <li>
+              <span class="ci">@</span
+              ><a href="mailto:katuwalrajesh1106@gmail.com"
+                >katuwalrajesh1106@gmail.com</a
+              >
+            </li>
+            <li>
+              <span class="ci">in</span><a href="#">rajesh-bahadur-katuwal</a>
+            </li>
+            <li><span class="ci">📍</span>Kyoto, Japan</li>
+          </ul>
+
+          <hr class="cv-hr" />
+          <div class="cv-sec-title">Experience</div>
+          <hr class="cv-hr" />
+
+          <div class="cv-entry">
+            <div class="cv-entry-date">09/2024 → 02/2026</div>
+            <div class="cv-entry-role">
+              Civil Engineer – Instructor · <em>CTEVT Affiliated College</em>
+            </div>
+            <ul>
+              <li>
+                Delivered lectures and practical training in surveying,
+                construction technology, structural engineering, and engineering
+                drawing.
+              </li>
+              <li>
+                Prepared lesson plans, instructional materials, assignments, and
+                examinations per the CTEVT curriculum.
+              </li>
+              <li>
+                Guided students in laboratory work, field surveys, and
+                project-based learning activities.
+              </li>
+              <li>
+                Assessed student performance through exams and practical
+                evaluations, providing constructive feedback.
+              </li>
+              <li>
+                Mentored students on technical skills, professional ethics, and
+                career development.
+              </li>
+            </ul>
+          </div>
+
+          <div class="cv-entry">
+            <div class="cv-entry-date">08/2023 → 10/2024</div>
+            <div class="cv-entry-role">
+              Civil Engineer · <em>Remote Engineering Consultancy</em>
+            </div>
+            <ul>
+              <li>
+                Coordinated with contractors, supervisors, and stakeholders to
+                ensure work followed approved designs and specifications.
+              </li>
+              <li>
+                Supervised site operations including column layout, brick
+                masonry, reinforcement placement, and formwork inspections.
+              </li>
+              <li>
+                Conducted site inspections to verify construction quality and
+                compliance with engineering standards.
+              </li>
+              <li>
+                Reviewed technical drawings and provided engineering support to
+                resolve on-site issues.
+              </li>
+            </ul>
+          </div>
+
+          <div class="cv-entry">
+            <div class="cv-entry-date">05/2021 → 05/2025</div>
+            <div class="cv-entry-role">
+              Site Civil Engineer · <em>Shanidev Nirman Sewa Pvt. Ltd.</em>
+            </div>
+            <ul>
+              <li>
+                Supervised and coordinated daily construction activities to
+                ensure work matched approved plans, specs, and schedules.
+              </li>
+              <li>
+                Collaborated with foremen, contractors, and project teams to
+                maintain efficient site operations.
+              </li>
+              <li>
+                Prepared and submitted daily, weekly, and monthly progress
+                reports to the Project Manager.
+              </li>
+              <li>
+                Conducted site inspections and monitored construction quality
+                for compliance with engineering standards.
+              </li>
+              <li>
+                Assisted in implementing health, safety, and environmental
+                regulations on site.
+              </li>
+              <li>
+                Monitored workforce productivity, material usage, and equipment
+                deployment.
+              </li>
+            </ul>
+          </div>
+
+          <div class="contrib-badge">
+            Group Contribution
+            <div class="contrib-bar">
+              <div class="contrib-fill" style="width: 75%"></div>
+            </div>
+            75%
+          </div>
+
+          <hr class="cv-hr" style="margin-top: 1.2rem" />
+          <div class="cv-sec-title">Project</div>
+          <hr class="cv-hr" />
+          <ul class="cv-research">
+            <li>
+              <strong>Group Portfolio Website</strong> (this site) — Visual
+              design and CSS styling for a three-member group portfolio — Web 1,
+              KCGI, 2024.
+            </li>
+          </ul>
+
+          <hr class="cv-hr" style="margin-top: 1.2rem" />
+          <div class="cv-sec-title">Education</div>
+          <hr class="cv-hr" />
+
+          <div class="cv-edu">
+            <div class="cv-edu-date">2026 → Present</div>
+            <div class="cv-edu-deg">
+              <em>M.Sc. in Information Technology</em>, Kyoto College of
+              Graduate Studies for Informatics, Japan
+            </div>
+          </div>
+          <div class="cv-edu">
+            <div class="cv-edu-date">2016 → 2020</div>
+            <div class="cv-edu-deg">
+              <em>Bachelor of Civil Engineering</em>, Purwanchal University,
+              Nepal
+            </div>
+          </div>
+          <div class="cv-edu">
+            <div class="cv-edu-date">2014 → 2016</div>
+            <div class="cv-edu-deg">
+              <em>+2 in Science</em>, Pentagon International College, Kathmandu,
+              Nepal
+            </div>
+          </div>
+        </main>
+      </div>
+
+      <!-- ── RAYAIN MD ── -->
+      <div id="rayain" class="cv-card rayain">
+        <aside class="cv-sidebar">
+          <img
+            class="cv-avatar"
+            src="images/rayain.png"
+            alt="Md Raian"
+            style="object-position: center 10%"
+          />
+
+          <div class="sb-block">
+            <div class="sb-title">Career Objectives</div>
+            <p class="sb-text">
+              I seek challenging opportunities where I can fully use my skills
+              for the success of the organization.
+            </p>
+          </div>
+
+          <div class="sb-block">
+            <div class="sb-title">Skills</div>
+            <div class="lang-row">
+              <span class="lang-name">Adaptability</span>
+              <div class="lang-bar">
+                <div class="lang-fill" style="width: 80%"></div>
+              </div>
+            </div>
+            <div class="lang-row">
+              <span class="lang-name">Call center</span>
+              <div class="lang-bar">
+                <div class="lang-fill" style="width: 80%"></div>
+              </div>
+            </div>
+            <div class="lang-row">
+              <span class="lang-name">Team player</span>
+              <div class="lang-bar">
+                <div class="lang-fill" style="width: 100%"></div>
+              </div>
+            </div>
+            <div class="lang-row">
+              <span class="lang-name">Data entry</span>
+              <div class="lang-bar">
+                <div class="lang-fill" style="width: 100%"></div>
+              </div>
+            </div>
+            <div class="lang-row">
+              <span class="lang-name">MS Word/Excel</span>
+              <div class="lang-bar">
+                <div class="lang-fill" style="width: 80%"></div>
+              </div>
+            </div>
+            <div class="lang-row">
+              <span class="lang-name">Stress handling</span>
+              <div class="lang-bar">
+                <div class="lang-fill" style="width: 100%"></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="sb-block">
+            <div class="sb-title">Languages</div>
+            <div class="lang-row">
+              <span class="lang-name">Bengali</span>
+              <div class="lang-bar">
+                <div class="lang-fill" style="width: 100%"></div>
+              </div>
+            </div>
+            <div class="lang-row">
+              <span class="lang-name">English</span>
+              <div class="lang-bar">
+                <div class="lang-fill" style="width: 70%"></div>
+              </div>
+            </div>
+            <div class="lang-row">
+              <span class="lang-name">Hindi</span>
+              <div class="lang-bar">
+                <div class="lang-fill" style="width: 60%"></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="sb-block">
+            <div class="sb-title">Hobbies</div>
+            <ul class="hobby-list">
+              <li>Video Games</li>
+              <li>Music</li>
+              <li>Design</li>
+              <li>Anime</li>
+            </ul>
+          </div>
+
+          <div class="sb-block">
+            <div class="sb-title">Current Address</div>
+            <p class="sb-text">
+              6-1 Sagahirosawa Minamigebanochō, Ukyo Ward, Kyoto, 616-8303
+            </p>
+            <div class="map-embed">
+              <iframe
+                src="https://www.google.com/maps?q=6-1%20Sagahirosawa%20Minamigebanocho%2C%20Ukyo%20Ward%2C%20Kyoto%2C%20616-8303&output=embed"
+                loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade"
+                title="Map of 6-1 Sagahirosawa Minamigebanochō, Ukyo Ward, Kyoto, 616-8303"
+              >
+              </iframe>
+            </div>
+            <a
+              class="map-link"
+              href="https://www.google.com/maps?q=6-1%20Sagahirosawa%20Minamigebanocho%2C%20Ukyo%20Ward%2C%20Kyoto%2C%20616-8303"
+              target="_blank"
+              rel="noopener"
+              >Open in Maps ↗</a
+            >
+          </div>
+
+          <div class="sb-id">Student ID: M26W0848· MD RAIAN</div>
+        </aside>
+
+        <main class="cv-main">
+          <div class="cv-name">MD <span>RAIAN</span></div>
+          <div class="cv-role">
+            Customer Service Professional · Web 1 Student
+          </div>
+
+          <ul class="cv-contact">
+            <li>
+              <span class="ci">@</span
+              ><a href="mailto:raianrateeq68@gmail.com"
+                >raianrateeq68@gmail.com</a
+              >
+            </li>
+            <li>
+              <span class="ci">☎</span
+              ><a href="tel:+8801749321433">+880 1749-321433</a>
+            </li>
+            <li><span class="ci">📍</span>Ukyo Ward, Kyoto, 616-8303</li>
+          </ul>
+
+          <hr class="cv-hr" />
+          <div class="cv-sec-title">Experience</div>
+          <hr class="cv-hr" />
+
+          <div class="cv-entry">
+            <div class="cv-entry-date">08/2025 → Present</div>
+            <div class="cv-entry-role">
+              Jr. Officer · <em>Salmon Global</em>
+            </div>
+          </div>
+
+          <div class="cv-entry">
+            <div class="cv-entry-date">06/2021 → 04/2025</div>
+            <div class="cv-entry-role">
+              Front Desk Officer (FDO) · <em>Al Barakah Hospital Ltd</em>
+            </div>
+          </div>
+
+          <div class="contrib-badge">
+            Group Contribution
+            <div class="contrib-bar">
+              <div class="contrib-fill" style="width: 70%"></div>
+            </div>
+            70%
+          </div>
+
+          <hr class="cv-hr" style="margin-top: 1.2rem" />
+          <div class="cv-sec-title">Project</div>
+          <hr class="cv-hr" />
+          <ul class="cv-research">
+            <li>
+              <strong>Group Portfolio Website</strong> (this site) —
+              Documentation, file structure, and final QA — Web 1, KCGI, 2024.
+            </li>
+          </ul>
+
+          <hr class="cv-hr" style="margin-top: 1.2rem" />
+          <div class="cv-sec-title">Education</div>
+          <hr class="cv-hr" />
+
+          <div class="cv-edu">
+            <div class="cv-edu-date">2026 → Present</div>
+            <div class="cv-edu-deg">
+              <em>M.Sc. in Information Technology</em>, Kyoto College of
+              Graduate Studies for Informatics, Japan
+            </div>
+          </div>
+          <div class="cv-edu">
+            <div class="cv-edu-date">2022</div>
+            <div class="cv-edu-deg">
+              <em>BBA</em> (GPA 2.50), Independent University of Bangladesh
+            </div>
+          </div>
+          <div class="cv-edu">
+            <div class="cv-edu-date">2015</div>
+            <div class="cv-edu-deg">
+              <em>HSC</em> (GPA 4.42), Dhaka Commerce College, Bangladesh
+            </div>
+          </div>
+          <div class="cv-edu">
+            <div class="cv-edu-date">2013</div>
+            <div class="cv-edu-deg">
+              <em>SSC</em> (GPA 4.63), Milestone School, Bangladesh
+            </div>
+          </div>
+
+          <hr class="cv-hr" style="margin-top: 1.2rem" />
+          <div class="cv-sec-title">Reference</div>
+          <hr class="cv-hr" />
+          <div class="cv-edu">
+            <div class="cv-edu-deg">
+              <em>Atiqur Rahman</em>, Moonster Publicity
+            </div>
+            <div style="font-size: 0.8rem; color: #555; margin-top: 3px">
+              Manager, Sales and Marketing
+            </div>
+          </div>
+        </main>
+      </div>
+    </div>
+    <!-- /cv-section -->
+
+    <!-- ══ FOOTER ══ -->
+    <footer>
+      <p>
+        <strong>Group Project Portfolio</strong> &nbsp;·&nbsp; Web 1 Project
+        &nbsp;·&nbsp; KCGI &nbsp;·&nbsp;
+      </p>
+      <p style="margin-top: 0.4rem">
+        Pujan Pujara &nbsp;·&nbsp; Rajesh Bahadur Katuwal &nbsp;·&nbsp; Md Raian
+      </p>
+      <address>
+        Kyoto College of Graduate Studies for Informatics (KCGI)<br />
+        Kyoto, Japan
+      </address>
+    </footer>
+  </body>
+</html>
